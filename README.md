@@ -23,7 +23,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,sass,tailwind,react,typescript,nextjs,git,postman,supabase,python,redux,vite,playwright" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,sass,tailwind,react,typescript,nextjs,git,postman,supabase,python,redux,vite,jest" alt="Tech Stack" />
 </p>
 
 ---
